@@ -1,0 +1,165 @@
+{
+  "pedidos_limpios": 1510,
+  "pedidos_completados": 1229,
+  "detalle_ventas": 2113,
+  "kpis": {
+    "K1": 119065900.0,
+    "K2": 96880.30919446705,
+    "K3": 81.3907284768212,
+    "K4": 21.721854304635762
+  },
+  "ventas_por_mes": {
+    "2025-06": 36194810.0,
+    "2025-04": 21217430.0,
+    "2025-05": 19096860.0,
+    "2025-01": 15531620.0,
+    "2025-02": 13625920.0,
+    "2025-03": 13399260.0
+  },
+  "ventas_por_categoria": {
+    "Electrónica": 36408890.0,
+    "Deportes": 32168100.0,
+    "Hogar": 21086210.0,
+    "Moda": 17633100.0,
+    "Libros": 11769600.0
+  },
+  "ventas_por_region": {
+    "Metropolitana": 39077820.0,
+    "Valparaíso": 32399420.0,
+    "Biobío": 15485050.0,
+    "Maule": 13515680.0,
+    "Coquimbo": 11068990.0,
+    "Araucanía": 4291740.0,
+    "Los Lagos": 3227200.0
+  },
+  "ventas_por_campana": {
+    "Sin campaña": 90307170.0,
+    "Verano": 13393400.0,
+    "Cyber Day": 7717490.0,
+    "Vuelta a clases": 7647840.0
+  },
+  "ventas_por_producto": {
+    "Balón de fútbol": 5359940.0,
+    "Mat de yoga": 5076840.0,
+    "Mancuernas 5 kg": 4675040.0,
+    "Disco SSD 1TB": 4292080.0,
+    "Cargador rápido": 4183940.0,
+    "Parlante portátil": 4048080.0,
+    "Tablet 10 pulgadas": 3557670.0,
+    "Bolso deportivo": 3492250.0,
+    "Power bank": 3361270.0,
+    "Set de sartenes": 3295960.0,
+    "Bicicleta estática": 3166190.0,
+    "Cafetera": 2976330.0,
+    "Monitor 24 pulgadas": 2927310.0,
+    "Teclado mecánico": 2638880.0,
+    "Polerón con capucha": 2604640.0,
+    "Webcam HD": 2602060.0,
+    "Smartwatch": 2520310.0,
+    "Hervidor eléctrico": 2416050.0,
+    "Guantes de gimnasio": 2349040.0,
+    "Cuerda para saltar": 2309670.0,
+    "Mouse inalámbrico": 2212490.0,
+    "Camisa de lino": 2078210.0,
+    "Botella deportiva": 2038440.0,
+    "Audífonos Bluetooth": 2035780.0,
+    "Cable USB-C": 2029020.0,
+    "Lentes de sol": 1983970.0,
+    "Zapatillas urbanas": 1960400.0,
+    "Lámpara LED": 1958650.0,
+    "Set de cuchillos": 1907340.0,
+    "Manual de fotografía": 1713720.0,
+    "Batidora": 1701860.0,
+    "Novela policial": 1610360.0,
+    "Vestido casual": 1557810.0,
+    "Plancha a vapor": 1517300.0,
+    "Termo acero": 1482370.0,
+    "Mochila": 1409550.0,
+    "Bufanda": 1316490.0,
+    "Billetera": 1312610.0,
+    "Juego de toallas": 1203470.0,
+    "Atlas de Chile": 1176510.0,
+    "Zapatillas running": 1140140.0,
+    "Aspiradora de mano": 1134600.0,
+    "Biografía": 1082200.0,
+    "Polera técnica": 1061500.0,
+    "Cómic": 1055120.0,
+    "Jeans clásico": 989620.0,
+    "Libro de cocina": 898800.0,
+    "Bandas elásticas": 831300.0,
+    "Chaqueta impermeable": 819220.0,
+    "Cinturón de cuero": 805300.0,
+    "Gorro de lana": 795280.0,
+    "Organizador de cocina": 774570.0,
+    "Ensayo de historia": 773150.0,
+    "Guía de Python": 762760.0,
+    "Poemario": 756070.0,
+    "Cojín decorativo": 717710.0,
+    "Libro infantil": 699520.0,
+    "Rodillera": 667750.0,
+    "Libro de autoayuda": 644790.0,
+    "Libro de cuentos": 596600.0
+  },
+  "top_clientes": [
+    {
+      "cliente_id": "cli_152",
+      "cliente_nombre": "Sofía Silva",
+      "region": "Valparaíso",
+      "total": 12642380.0
+    },
+    {
+      "cliente_id": "cli_91",
+      "cliente_nombre": "Diego Torres",
+      "region": "Maule",
+      "total": 5211150.0
+    },
+    {
+      "cliente_id": "cli_70",
+      "cliente_nombre": "Matías Rodríguez",
+      "region": "Coquimbo",
+      "total": 3187650.0
+    },
+    {
+      "cliente_id": "cli_20",
+      "cliente_nombre": "Joaquín Rodríguez",
+      "region": "Valparaíso",
+      "total": 2728640.0
+    },
+    {
+      "cliente_id": "cli_90",
+      "cliente_nombre": "Sebastián Silva",
+      "region": "Metropolitana",
+      "total": 2522080.0
+    },
+    {
+      "cliente_id": "cli_15",
+      "cliente_nombre": "Constanza Fuentes",
+      "region": "Metropolitana",
+      "total": 2400800.0
+    },
+    {
+      "cliente_id": "cli_175",
+      "cliente_nombre": "Tomás Torres",
+      "region": "Biobío",
+      "total": 1950040.0
+    },
+    {
+      "cliente_id": "cli_47",
+      "cliente_nombre": "Camila Pérez",
+      "region": "Biobío",
+      "total": 1732060.0
+    },
+    {
+      "cliente_id": "cli_106",
+      "cliente_nombre": "Cristóbal Valenzuela",
+      "region": "Metropolitana",
+      "total": 1571780.0
+    },
+    {
+      "cliente_id": "cli_88",
+      "cliente_nombre": "Cristóbal López",
+      "region": "Metropolitana",
+      "total": 1496740.0
+    }
+  ]
+}

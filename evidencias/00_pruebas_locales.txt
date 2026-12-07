@@ -1,0 +1,18 @@
+test_antes (test_local.TestETL.test_antes) ... ok
+test_despues (test_local.TestETL.test_despues) ... ok
+test_origen_alterado (test_local.TestETL.test_origen_alterado) ... ok
+test_rechazo_cliente (test_local.TestETL.test_rechazo_cliente) ... ok
+test_rechazo_precio (test_local.TestETL.test_rechazo_precio) ... ok
+test_rechazo_producto (test_local.TestETL.test_rechazo_producto) ... ok
+test_repetibilidad (test_local.TestETL.test_repetibilidad) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.518s
+
+OK
+pedidos_limpios: 1500 documentos verificados campo a campo
+detalle_ventas: 2103 documentos verificados campo a campo
+pedidos_limpios: 1510 documentos verificados campo a campo
+detalle_ventas: 2113 documentos verificados campo a campo
+pedidos_limpios: 1500 documentos verificados campo a campo
+detalle_ventas: 2103 documentos verificados campo a campo

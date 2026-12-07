@@ -1,0 +1,40 @@
+﻿{
+    "value":  [
+                  {
+                      "posicion":  1,
+                      "producto":  "BalÃ³n de fÃºtbol",
+                      "categoria":  "Deportes",
+                      "unidades":  38,
+                      "monto":  5359940
+                  },
+                  {
+                      "posicion":  2,
+                      "producto":  "Mat de yoga",
+                      "categoria":  "Deportes",
+                      "unidades":  26,
+                      "monto":  5076840
+                  },
+                  {
+                      "posicion":  3,
+                      "producto":  "Mancuernas 5 kg",
+                      "categoria":  "Deportes",
+                      "unidades":  32,
+                      "monto":  4675040
+                  },
+                  {
+                      "posicion":  4,
+                      "producto":  "Cargador rÃ¡pido",
+                      "categoria":  "ElectrÃ³nica",
+                      "unidades":  26,
+                      "monto":  4183940
+                  },
+                  {
+                      "posicion":  5,
+                      "producto":  "Parlante portÃ¡til",
+                      "categoria":  "ElectrÃ³nica",
+                      "unidades":  27,
+                      "monto":  4048080
+                  }
+              ],
+    "Count":  5
+}

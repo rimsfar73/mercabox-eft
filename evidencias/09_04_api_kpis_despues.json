@@ -1,0 +1,37 @@
+﻿{
+    "pedidos_analizados":  1510,
+    "kpis":  [
+                 {
+                     "kpi":  "K1",
+                     "nombre":  "Ventas totales",
+                     "valor":  119065900.0,
+                     "unidad":  "CLP",
+                     "meta":  110000000,
+                     "cumple":  true
+                 },
+                 {
+                     "kpi":  "K2",
+                     "nombre":  "Ticket promedio",
+                     "valor":  96880.31,
+                     "unidad":  "CLP",
+                     "meta":  100000,
+                     "cumple":  false
+                 },
+                 {
+                     "kpi":  "K3",
+                     "nombre":  "Tasa de conversiÃ³n",
+                     "valor":  81.39,
+                     "unidad":  "%",
+                     "meta":  80,
+                     "cumple":  true
+                 },
+                 {
+                     "kpi":  "K4",
+                     "nombre":  "Pedidos de clientes nuevos",
+                     "valor":  21.72,
+                     "unidad":  "%",
+                     "meta":  25,
+                     "cumple":  false
+                 }
+             ]
+}

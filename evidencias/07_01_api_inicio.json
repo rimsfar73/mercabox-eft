@@ -1,0 +1,7 @@
+﻿{
+    "api":  "MercaBox",
+    "endpoints":  [
+                      "/kpis",
+                      "/top-productos"
+                  ]
+}

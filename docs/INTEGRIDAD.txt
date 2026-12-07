@@ -1,0 +1,6 @@
+clientes.json SHA256 96765da5efed06a5299816a6d6049d398701a5d786369021289c79b2c08155d9 (idéntico al anexo y candidato)
+productos.json SHA256 7715d92fb6dab4427c7b5da1967c4a5ce01b38c3404d95efbd06634d3a94bb59 (idéntico al anexo y candidato)
+pedidos.json SHA256 6ff33a63f8565f4dd123bdbef3d7d2351c7754215e6bef9d1e6556f20129eba1 (idéntico al anexo y candidato)
+cargar.py original preservado byte a byte; versión operativa adaptada
+agregar_pedidos.py original preservado byte a byte; versión operativa adaptada
+Sintaxis Python: OK
